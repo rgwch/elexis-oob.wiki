@@ -5,4 +5,4 @@ Dieses Wiki dient als unstrukturierte knowledge base fürs Elexis Ökosystem. Es
 Eine Art Inhaltsverzeichnis:
 
 Backup: [Konzepte](https://elexis.ch/oob/doc/#!backup.md)
-Sicherheit: [TLS/SSL Erklärungen](https://elexis.ch/oob/doc/#!tls.md), [[SSH Verbindung]]
+Sicherheit: [TLS/SSL Erklärungen](https://elexis.ch/oob/doc/#!tls.md), [SSH Verbindung](https://elexis.ch/oob/doc/#!mobile.md)

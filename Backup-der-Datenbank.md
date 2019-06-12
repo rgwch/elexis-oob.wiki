@@ -10,7 +10,11 @@ Vorgehen Backup und Restore: Entweder manuell kopieren, oder ein Standard-Backup
 
 Damit werden die Daten nicht in einem versionsspezifischen Binärformar gespeichert, sondern als Folge von SQL-Befehlen, geradeso, als würde man jeden Datensatz einzeln in den Server eintippen. Dieses Verfahren funktioniert auch versions- und betriebssystemübergreifend. Der Nachteil ist, dass eine solche Backup-Datei grösser ist, und dass das Backup auch länger dauert. Dafür muss der Server nicht heruntergefahren werden. 
 
-Vorgehen Backup: `mysqldump -h hostname -u username -ppasswort -P port datenbankname >dumpfile.sql`, wobei -h nur angegeben werden muss, falls die Datenbank sich nicht auf demselben Computer befindet, und -P nur, falls der Port nicht auf dem Standard (3306) eingestellt ist. Beachten Sie, das zwischen p und dem Passwort kein Leerzeichen stehen darf. Man kann -p auch ohne Passwort schreiben, dann wird man interaktiv zur Eingabe aufgefordert.
+Vorgehen Backup: 
+
+    mysqldump -h hostname -u username -ppasswort -P port datenbankname >dumpfile.sql
+
+wobei -h nur angegeben werden muss, falls die Datenbank sich nicht auf demselben Computer befindet, und -P nur, falls der Port nicht auf dem Standard (3306) eingestellt ist. Beachten Sie, das zwischen p und dem Passwort kein Leerzeichen stehen darf. Man kann -p auch ohne Passwort schreiben, dann wird man interaktiv zur Eingabe aufgefordert.
 
 Vorgehen Restore: 
 
@@ -20,5 +24,5 @@ Vorgehen Restore:
     use datenbankname
     source /pfad/zum/dumpfile.sql
 
- 
+ Für -h und -P gilt dasselbe wie oben.
  

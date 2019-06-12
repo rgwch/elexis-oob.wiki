@@ -6,4 +6,6 @@ Eine Art Inhaltsverzeichnis:
 
 * Backup: [Konzepte](https://elexis.ch/oob/doc/#!backup.md)
 
+* Installation: [[Upgrade bestehende Elexis-Installation]]
+
 * Sicherheit: [TLS/SSL Erklärungen](https://elexis.ch/oob/doc/#!tls.md), [SSH Verbindung](https://elexis.ch/oob/doc/#!mobile.md)

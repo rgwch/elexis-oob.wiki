@@ -6,7 +6,7 @@ Um ein Dumpfile (backup.sql) in die OOB Datenbank einzulesen, gehen Sie so vor:
 
 * Ein Terminal im Container öffnen: `docker exec -it elx_elexisdb /bin/bash`
 
-Die restlichen Befehle werden dann innerhalb des Containers abgesetzt. Wir loggen uns in den mysql-Server ein, erstellen die Datenbank neu und befallen sie aus dem Dumpfile. Danach verlassen wir mysql, löschen das Dumpfile und verlassen den Container:
+Die restlichen Befehle werden dann innerhalb des Containers abgesetzt. Wir loggen uns in den mysql-Server ein, erstellen die Datenbank neu und befüllen sie aus dem Dumpfile. Danach verlassen wir mysql, löschen das Dumpfile und verlassen den Container:
 
     mysql -u root -pelexisadmin
     drop database elexisoob
